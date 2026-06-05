@@ -1,0 +1,118 @@
+version: '3.8'
+
+services:
+  # ===========================================
+  # MongoDB Database
+  # ===========================================
+  mongodb:
+    image: mongo:7.0
+    container_name: lead_mongodb
+    restart: always
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: admin
+      MONGO_INITDB_ROOT_PASSWORD: secretpassword
+      MONGO_INITDB_DATABASE: lead_generation
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongodb_data:/data/db
+      - mongodb_config:/data/configdb
+    networks:
+      - lead_network
+    healthcheck:
+      test: echo 'db.runCommand("ping").ok' | mongosh localhost:27017/test --quiet
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # ===========================================
+  # FastAPI Application
+  # ===========================================
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: lead_api
+    restart: always
+    environment:
+      - MONGODB_URL=mongodb://admin:secretpassword@mongodb:27017/lead_generation?authSource=admin
+      - DB_NAME=lead_generation
+      - API_HOST=0.0.0.0
+      - API_PORT=8000
+      - MAX_CONCURRENT_TASKS=50
+      - LOG_LEVEL=INFO
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./app:/app/app
+      - ./logs:/app/logs
+      - ./exports:/app/exports
+      - linkedin_session:/app/linkedin_session
+    depends_on:
+      mongodb:
+        condition: service_healthy
+    networks:
+      - lead_network
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # ===========================================
+  # Redis (Optional - for future queue management)
+  # ===========================================
+  redis:
+    image: redis:7-alpine
+    container_name: lead_redis
+    restart: always
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    networks:
+      - lead_network
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # ===========================================
+  # Nginx Reverse Proxy (Optional)
+  # ===========================================
+  nginx:
+    image: nginx:alpine
+    container_name: lead_nginx
+    restart: always
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./ssl:/etc/nginx/ssl:ro
+    depends_on:
+      - api
+    networks:
+      - lead_network
+
+# ===========================================
+# Networks
+# ===========================================
+networks:
+  lead_network:
+    driver: bridge
+
+# ===========================================
+# Volumes
+# ===========================================
+volumes:
+  mongodb_data:
+    driver: local
+  mongodb_config:
+    driver: local
+  redis_data:
+    driver: local
+  linkedin_session:
+    driver: local
+

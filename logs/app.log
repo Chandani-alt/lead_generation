@@ -1,0 +1,216 @@
+2026-06-02 03:11:14 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 03:11:14 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 03:11:17 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 03:11:17 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 03:11:21 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 03:11:21 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 03:11:33 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 03:11:33 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 03:11:37 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 03:11:37 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 03:11:41 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 03:11:41 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 03:11:46 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 03:11:47 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 03:11:58 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 03:11:58 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 03:12:01 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 03:12:01 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 03:12:04 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 03:12:04 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 03:13:41 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 03:14:50 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 03:17:25 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 03:17:25 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 03:17:27 | INFO     | app.main:lifespan - 🚀 Starting Lead Generation API
+2026-06-02 03:17:27 | INFO     | app.main:lifespan - 🚀 Starting Lead Generation API
+2026-06-02 03:17:32 | ERROR    | app.database:connect - ❌ MongoDB connection failed: SSL handshake failed: ac-oixaopw-shard-00-00.kw4xe1v.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1007) (configured timeouts: socketTimeoutMS: 10000.0ms, connectTimeoutMS: 10000.0ms),SSL handshake failed: ac-oixaopw-shard-00-01.kw4xe1v.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1007) (configured timeouts: socketTimeoutMS: 10000.0ms, connectTimeoutMS: 10000.0ms),SSL handshake failed: ac-oixaopw-shard-00-02.kw4xe1v.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1007) (configured timeouts: socketTimeoutMS: 10000.0ms, connectTimeoutMS: 10000.0ms), Timeout: 5.0s, Topology Description: <TopologyDescription id: 6a1eadb7d001e075d7e3e96a, topology_type: ReplicaSetNoPrimary, servers: [<ServerDescription ('ac-oixaopw-shard-00-00.kw4xe1v.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-oixaopw-shard-00-00.kw4xe1v.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1007) (configured timeouts: socketTimeoutMS: 10000.0ms, connectTimeoutMS: 10000.0ms)')>, <ServerDescription ('ac-oixaopw-shard-00-01.kw4xe1v.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-oixaopw-shard-00-01.kw4xe1v.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1007) (configured timeouts: socketTimeoutMS: 10000.0ms, connectTimeoutMS: 10000.0ms)')>, <ServerDescription ('ac-oixaopw-shard-00-02.kw4xe1v.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-oixaopw-shard-00-02.kw4xe1v.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1007) (configured timeouts: socketTimeoutMS: 10000.0ms, connectTimeoutMS: 10000.0ms)')>]>
+2026-06-02 03:17:32 | ERROR    | app.database:connect - ❌ MongoDB connection failed: SSL handshake failed: ac-oixaopw-shard-00-01.kw4xe1v.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1007) (configured timeouts: socketTimeoutMS: 10000.0ms, connectTimeoutMS: 10000.0ms),SSL handshake failed: ac-oixaopw-shard-00-02.kw4xe1v.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1007) (configured timeouts: socketTimeoutMS: 10000.0ms, connectTimeoutMS: 10000.0ms),SSL handshake failed: ac-oixaopw-shard-00-00.kw4xe1v.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1007) (configured timeouts: socketTimeoutMS: 10000.0ms, connectTimeoutMS: 10000.0ms), Timeout: 5.0s, Topology Description: <TopologyDescription id: 6a1eadb70356aa0c0754ed7c, topology_type: ReplicaSetNoPrimary, servers: [<ServerDescription ('ac-oixaopw-shard-00-00.kw4xe1v.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-oixaopw-shard-00-00.kw4xe1v.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1007) (configured timeouts: socketTimeoutMS: 10000.0ms, connectTimeoutMS: 10000.0ms)')>, <ServerDescription ('ac-oixaopw-shard-00-01.kw4xe1v.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-oixaopw-shard-00-01.kw4xe1v.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1007) (configured timeouts: socketTimeoutMS: 10000.0ms, connectTimeoutMS: 10000.0ms)')>, <ServerDescription ('ac-oixaopw-shard-00-02.kw4xe1v.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-oixaopw-shard-00-02.kw4xe1v.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1007) (configured timeouts: socketTimeoutMS: 10000.0ms, connectTimeoutMS: 10000.0ms)')>]>
+2026-06-02 03:17:59 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 03:18:00 | INFO     | app.main:lifespan - 🚀 Starting Lead Generation API
+2026-06-02 03:18:05 | ERROR    | app.database:connect - ❌ MongoDB connection failed: SSL handshake failed: ac-oixaopw-shard-00-02.kw4xe1v.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1007) (configured timeouts: socketTimeoutMS: 10000.0ms, connectTimeoutMS: 10000.0ms),SSL handshake failed: ac-oixaopw-shard-00-00.kw4xe1v.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1007) (configured timeouts: socketTimeoutMS: 10000.0ms, connectTimeoutMS: 10000.0ms),SSL handshake failed: ac-oixaopw-shard-00-01.kw4xe1v.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1007) (configured timeouts: socketTimeoutMS: 10000.0ms, connectTimeoutMS: 10000.0ms), Timeout: 5.0s, Topology Description: <TopologyDescription id: 6a1eadd83eaa87414568d0d9, topology_type: ReplicaSetNoPrimary, servers: [<ServerDescription ('ac-oixaopw-shard-00-00.kw4xe1v.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-oixaopw-shard-00-00.kw4xe1v.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1007) (configured timeouts: socketTimeoutMS: 10000.0ms, connectTimeoutMS: 10000.0ms)')>, <ServerDescription ('ac-oixaopw-shard-00-01.kw4xe1v.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-oixaopw-shard-00-01.kw4xe1v.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1007) (configured timeouts: socketTimeoutMS: 10000.0ms, connectTimeoutMS: 10000.0ms)')>, <ServerDescription ('ac-oixaopw-shard-00-02.kw4xe1v.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-oixaopw-shard-00-02.kw4xe1v.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1007) (configured timeouts: socketTimeoutMS: 10000.0ms, connectTimeoutMS: 10000.0ms)')>]>
+2026-06-02 03:35:28 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 03:35:29 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 03:35:29 | INFO     | app.main:lifespan - 🚀 Starting Lead Generation API
+2026-06-02 03:35:29 | ERROR    | app.database:connect - ❌ MongoDB connection failed: The DNS query name does not exist: _mongodb._tcp.cluster.mongodb.net.
+2026-06-02 03:35:30 | INFO     | app.main:lifespan - 🚀 Starting Lead Generation API
+2026-06-02 03:35:30 | ERROR    | app.database:connect - ❌ MongoDB connection failed: The DNS query name does not exist: _mongodb._tcp.cluster.mongodb.net.
+2026-06-02 03:36:05 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 03:36:06 | INFO     | app.main:lifespan - 🚀 Starting Lead Generation API
+2026-06-02 03:36:06 | ERROR    | app.database:connect - ❌ MongoDB connection failed: The DNS query name does not exist: _mongodb._tcp.cluster.mongodb.net.
+2026-06-02 03:37:25 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 03:37:26 | INFO     | app.main:lifespan - 🚀 Starting Lead Generation API
+2026-06-02 03:37:26 | INFO     | app.database:_create_indexes - ✅ Database indexes created
+2026-06-02 03:37:26 | INFO     | app.database:connect - ✅ MongoDB connected: data-scrapping
+2026-06-02 03:46:15 | INFO     | app.main:scrape_leads - Received scraping request: software companies
+2026-06-02 03:46:15 | INFO     | app.processors.services.scraping_service:scrape_leads - 🚀 Starting scraping job: software companies
+2026-06-02 03:46:15 | INFO     | app.processors.services.scraping_service:scrape_leads - 📍 Step 1: LinkedIn company discovery
+2026-06-02 03:46:16 | INFO     | app.scrapers.linkedin_scraper:initialize - ✅ LinkedIn scraper initialized
+2026-06-02 03:46:17 | INFO     | app.scrapers.linkedin_scraper:scrape_companies - 🔎 Searching LinkedIn: software companies
+2026-06-02 03:46:21 | INFO     | app.scrapers.linkedin_scraper:scrape_companies - 📄 Processing page 1/5
+2026-06-02 03:46:38 | WARNING  | app.scrapers.linkedin_scraper:scrape_companies - No company results found
+2026-06-02 03:46:38 | INFO     | app.scrapers.linkedin_scraper:scrape_companies - 🎉 Total companies extracted: 0
+2026-06-02 03:46:38 | INFO     | app.scrapers.linkedin_scraper:close - LinkedIn scraper closed
+2026-06-02 03:48:16 | INFO     | app.main:scrape_leads - Received scraping request: tech
+2026-06-02 03:48:16 | INFO     | app.processors.services.scraping_service:scrape_leads - 🚀 Starting scraping job: tech
+2026-06-02 03:48:16 | INFO     | app.processors.services.scraping_service:scrape_leads - 📍 Step 1: LinkedIn company discovery
+2026-06-02 03:48:17 | INFO     | app.scrapers.linkedin_scraper:initialize - ✅ LinkedIn scraper initialized
+2026-06-02 03:48:17 | INFO     | app.scrapers.linkedin_scraper:scrape_companies - 🔎 Searching LinkedIn: tech
+2026-06-02 03:48:22 | INFO     | app.scrapers.linkedin_scraper:scrape_companies - 📄 Processing page 1/5
+2026-06-02 03:48:38 | WARNING  | app.scrapers.linkedin_scraper:scrape_companies - No company results found
+2026-06-02 03:48:38 | INFO     | app.scrapers.linkedin_scraper:scrape_companies - 🎉 Total companies extracted: 0
+2026-06-02 03:48:38 | INFO     | app.scrapers.linkedin_scraper:close - LinkedIn scraper closed
+2026-06-02 04:24:20 | INFO     | app.main:lifespan - 👋 Shutting down Lead Generation API
+2026-06-02 04:24:20 | INFO     | app.database:disconnect - MongoDB connection closed
+2026-06-02 04:24:21 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 04:24:23 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 04:24:23 | INFO     | app.main:lifespan - 🚀 Starting Lead Generation API
+2026-06-02 04:24:24 | INFO     | app.database:_create_indexes - ✅ Database indexes created
+2026-06-02 04:24:24 | INFO     | app.database:connect - ✅ MongoDB connected: data-scrapping
+2026-06-02 04:24:24 | INFO     | app.main:lifespan - 🚀 Starting Lead Generation API
+2026-06-02 04:24:25 | INFO     | app.database:_create_indexes - ✅ Database indexes created
+2026-06-02 04:24:25 | INFO     | app.database:connect - ✅ MongoDB connected: data-scrapping
+2026-06-02 04:25:09 | INFO     | app.main:lifespan - 👋 Shutting down Lead Generation API
+2026-06-02 04:25:09 | INFO     | app.database:disconnect - MongoDB connection closed
+2026-06-02 04:25:09 | INFO     | app.main:lifespan - 👋 Shutting down Lead Generation API
+2026-06-02 04:25:09 | INFO     | app.database:disconnect - MongoDB connection closed
+2026-06-02 04:25:11 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 04:25:11 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 04:25:12 | INFO     | app.main:lifespan - 🚀 Starting Lead Generation API
+2026-06-02 04:25:12 | INFO     | app.database:_create_indexes - ✅ Database indexes created
+2026-06-02 04:25:12 | INFO     | app.database:connect - ✅ MongoDB connected: data-scrapping
+2026-06-02 04:25:13 | INFO     | app.main:lifespan - 🚀 Starting Lead Generation API
+2026-06-02 04:25:13 | INFO     | app.database:_create_indexes - ✅ Database indexes created
+2026-06-02 04:25:13 | INFO     | app.database:connect - ✅ MongoDB connected: data-scrapping
+2026-06-02 04:25:13 | INFO     | app.main:lifespan - 👋 Shutting down Lead Generation API
+2026-06-02 04:25:13 | INFO     | app.database:disconnect - MongoDB connection closed
+2026-06-02 04:25:13 | INFO     | app.main:lifespan - 👋 Shutting down Lead Generation API
+2026-06-02 04:25:13 | INFO     | app.database:disconnect - MongoDB connection closed
+2026-06-02 04:25:15 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 04:25:15 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 04:25:17 | INFO     | app.main:lifespan - 🚀 Starting Lead Generation API
+2026-06-02 04:25:17 | INFO     | app.main:lifespan - 🚀 Starting Lead Generation API
+2026-06-02 04:25:17 | INFO     | app.database:_create_indexes - ✅ Database indexes created
+2026-06-02 04:25:17 | INFO     | app.database:connect - ✅ MongoDB connected: data-scrapping
+2026-06-02 04:25:17 | INFO     | app.database:_create_indexes - ✅ Database indexes created
+2026-06-02 04:25:17 | INFO     | app.database:connect - ✅ MongoDB connected: data-scrapping
+2026-06-02 04:26:12 | INFO     | app.main:lifespan - 👋 Shutting down Lead Generation API
+2026-06-02 04:26:12 | INFO     | app.database:disconnect - MongoDB connection closed
+2026-06-02 04:26:12 | INFO     | app.main:lifespan - 👋 Shutting down Lead Generation API
+2026-06-02 04:26:12 | INFO     | app.database:disconnect - MongoDB connection closed
+2026-06-02 04:26:14 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 04:26:14 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 04:26:16 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 04:26:17 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 04:34:35 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 04:34:36 | INFO     | app.main:lifespan - 🚀 Starting Lead Generation API
+2026-06-02 04:34:36 | INFO     | app.database:_create_indexes - ✅ Database indexes created
+2026-06-02 04:34:36 | INFO     | app.database:connect - ✅ MongoDB connected: data-scrapping
+2026-06-02 04:38:26 | INFO     | app.main:lifespan - 👋 Shutting down Lead Generation API
+2026-06-02 04:38:26 | INFO     | app.database:disconnect - MongoDB connection closed
+2026-06-02 04:38:43 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 04:38:44 | INFO     | app.main:lifespan - 🚀 Starting Lead Generation API
+2026-06-02 04:38:44 | INFO     | app.database:_create_indexes - ✅ Database indexes created
+2026-06-02 04:38:44 | INFO     | app.database:connect - ✅ MongoDB connected: data-scrapping
+2026-06-02 06:12:29 | INFO     | app.main:scrape_leads - Received scraping request: software
+2026-06-02 06:12:29 | INFO     | app.processors.services.scraping_service:scrape_leads - 🚀 Starting scraping job: software
+2026-06-02 06:12:29 | INFO     | app.processors.services.scraping_service:scrape_leads - 📍 Step 1: LinkedIn company discovery
+2026-06-02 06:12:29 | INFO     | app.scrapers.linkedin_scraper:initialize - Initializing LinkedIn scraper (session: default)
+2026-06-02 06:12:34 | WARNING  | app.scrapers.linkedin_scraper:_validate_session - Session expired - login required
+2026-06-02 06:12:34 | INFO     | app.scrapers.linkedin_scraper:initialize - ✓ LinkedIn scraper initialized successfully
+2026-06-02 06:12:34 | ERROR    | app.processors.services.scraping_service:scrape_leads - Scraping job failed: Session is not valid. Please login first.
+2026-06-02 06:12:34 | INFO     | app.scrapers.linkedin_scraper:close - LinkedIn scraper closed
+2026-06-02 06:12:47 | INFO     | app.main:scrape_leads - Received scraping request: software
+2026-06-02 06:12:47 | INFO     | app.processors.services.scraping_service:scrape_leads - 🚀 Starting scraping job: software
+2026-06-02 06:12:47 | INFO     | app.processors.services.scraping_service:scrape_leads - 📍 Step 1: LinkedIn company discovery
+2026-06-02 06:12:47 | INFO     | app.scrapers.linkedin_scraper:initialize - Initializing LinkedIn scraper (session: default)
+2026-06-02 06:12:52 | WARNING  | app.scrapers.linkedin_scraper:_validate_session - Session expired - login required
+2026-06-02 06:12:52 | INFO     | app.scrapers.linkedin_scraper:initialize - ✓ LinkedIn scraper initialized successfully
+2026-06-02 06:12:52 | ERROR    | app.processors.services.scraping_service:scrape_leads - Scraping job failed: Session is not valid. Please login first.
+2026-06-02 06:12:53 | INFO     | app.scrapers.linkedin_scraper:close - LinkedIn scraper closed
+2026-06-02 06:46:50 | INFO     | app.main:lifespan - 👋 Shutting down Lead Generation API
+2026-06-02 06:46:50 | INFO     | app.database:disconnect - MongoDB connection closed
+2026-06-02 06:47:47 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 06:47:48 | INFO     | app.main:lifespan - 🚀 Starting Lead Generation API
+2026-06-02 06:47:48 | INFO     | app.database:_create_indexes - ✅ Database indexes created
+2026-06-02 06:47:48 | INFO     | app.database:connect - ✅ MongoDB connected: data-scrapping
+2026-06-02 06:54:18 | INFO     | app.main:scrape_leads - Received scraping request: software companies usa
+2026-06-02 06:54:18 | INFO     | app.processors.services.scraping_service:scrape_leads - 🚀 Starting scraping job: software companies usa
+2026-06-02 06:54:18 | INFO     | app.processors.services.scraping_service:scrape_leads - 📍 Step 1: LinkedIn company discovery
+2026-06-02 06:54:18 | INFO     | app.scrapers.linkedin_scraper:initialize - Initializing LinkedIn scraper (session: default)
+2026-06-02 06:54:24 | WARNING  | app.scrapers.linkedin_scraper:_validate_session - Session expired - login required
+2026-06-02 06:54:24 | INFO     | app.scrapers.linkedin_scraper:initialize - ✓ LinkedIn scraper initialized successfully
+2026-06-02 06:54:24 | ERROR    | app.processors.services.scraping_service:scrape_leads - Scraping job failed: Session is not valid. Please login first.
+2026-06-02 06:54:24 | INFO     | app.scrapers.linkedin_scraper:close - LinkedIn scraper closed
+2026-06-02 07:14:41 | INFO     | app.main:scrape_leads - Received scraping request: software companies
+2026-06-02 07:14:41 | INFO     | app.processors.services.scraping_service:scrape_leads - 🚀 Starting scraping job: software companies
+2026-06-02 07:14:41 | INFO     | app.processors.services.scraping_service:scrape_leads - 📍 Step 1: LinkedIn company discovery
+2026-06-02 07:14:41 | INFO     | app.scrapers.linkedin_scraper:initialize - Initializing LinkedIn scraper (session: default)
+2026-06-02 07:14:46 | WARNING  | app.scrapers.linkedin_scraper:_validate_session - Session expired - login required
+2026-06-02 07:14:46 | INFO     | app.scrapers.linkedin_scraper:initialize - ✓ LinkedIn scraper initialized successfully
+2026-06-02 07:14:46 | ERROR    | app.processors.services.scraping_service:scrape_leads - Scraping job failed: Session is not valid. Please login first.
+2026-06-02 07:14:46 | INFO     | app.scrapers.linkedin_scraper:close - LinkedIn scraper closed
+2026-06-02 07:20:31 | INFO     | app.main:lifespan - 👋 Shutting down Lead Generation API
+2026-06-02 07:20:31 | INFO     | app.database:disconnect - MongoDB connection closed
+2026-06-02 07:20:33 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 07:20:34 | INFO     | app.main:lifespan - 🚀 Starting Lead Generation API
+2026-06-02 07:20:34 | INFO     | app.database:_create_indexes - ✅ Database indexes created
+2026-06-02 07:20:34 | INFO     | app.database:connect - ✅ MongoDB connected: data-scrapping
+2026-06-02 07:22:10 | INFO     | app.main:lifespan - 👋 Shutting down Lead Generation API
+2026-06-02 07:22:10 | INFO     | app.database:disconnect - MongoDB connection closed
+2026-06-02 07:22:12 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 07:22:12 | INFO     | app.main:lifespan - 🚀 Starting Lead Generation API
+2026-06-02 07:22:13 | INFO     | app.database:_create_indexes - ✅ Database indexes created
+2026-06-02 07:22:13 | INFO     | app.database:connect - MongoDB connected: data-scrapping
+2026-06-02 07:23:10 | INFO     | app.main:lifespan - 👋 Shutting down Lead Generation API
+2026-06-02 07:23:10 | INFO     | app.database:disconnect - MongoDB connection closed
+2026-06-02 07:23:12 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 07:24:09 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 07:25:38 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 07:27:52 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 07:28:27 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 07:29:16 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 07:29:26 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 07:32:09 | INFO     | app.utils.logger:setup_logger - Logger initialized
+2026-06-02 16:52:46 | INFO     | app.main:lifespan - 🚀 Starting Fast Lead Generation API
+2026-06-02 16:52:47 | INFO     | app.database:_create_indexes - ✅ Database indexes created
+2026-06-02 16:52:47 | INFO     | app.database:connect - MongoDB connected: data-scrapping
+2026-06-02 16:52:47 | WARNING  | app.utils.cache:connect - Redis connection failed: Error 111 connecting to localhost:6379. Connection refused.
+2026-06-02 17:19:29 | INFO     | app.main:lifespan - 👋 Shutting down
+2026-06-02 17:19:29 | INFO     | app.database:disconnect - MongoDB connection closed
+2026-06-02 17:19:30 | INFO     | app.main:lifespan - 🚀 Starting Fast Lead Generation API
+2026-06-02 17:19:31 | INFO     | app.database:_create_indexes - ✅ Database indexes created
+2026-06-02 17:19:31 | INFO     | app.database:connect - ✅ MongoDB connected: data-scrapping
+2026-06-02 17:19:31 | WARNING  | app.utils.cache:connect - Redis connection failed: Error 111 connecting to localhost:6379. Connection refused.
+2026-06-02 17:19:53 | INFO     | app.main:lifespan - 👋 Shutting down
+2026-06-02 17:19:53 | INFO     | app.database:disconnect - MongoDB connection closed
+2026-06-02 17:19:55 | INFO     | app.main:lifespan - 🚀 Starting Fast Lead Generation API
+2026-06-02 17:19:55 | INFO     | app.database:_create_indexes - ✅ Database indexes created
+2026-06-02 17:19:55 | INFO     | app.database:connect - ✅ MongoDB connected: data-scrapping
+2026-06-02 17:19:55 | WARNING  | app.utils.cache:connect - Redis connection failed: Error 111 connecting to localhost:6379. Connection refused.
+2026-06-02 17:20:39 | INFO     | app.main:lifespan - 👋 Shutting down
+2026-06-02 17:20:39 | INFO     | app.database:disconnect - MongoDB connection closed
+2026-06-02 17:20:42 | INFO     | app.main:lifespan - 🚀 Starting Fast Lead Generation API
+2026-06-02 17:20:42 | INFO     | app.database:_create_indexes - ✅ Database indexes created
+2026-06-02 17:20:42 | INFO     | app.database:connect - ✅ MongoDB connected: data-scrapping
+2026-06-02 17:20:42 | WARNING  | app.utils.cache:connect - Redis connection failed: Error 111 connecting to localhost:6379. Connection refused.
+2026-06-02 17:20:47 | INFO     | app.main:lifespan - 🛑 Shutting down
+2026-06-02 17:20:47 | INFO     | app.database:disconnect - MongoDB connection closed
+2026-06-02 17:20:48 | INFO     | app.main:lifespan - 🚀 Starting Fast Lead Generation API
+2026-06-02 17:20:49 | INFO     | app.database:_create_indexes - ✅ Database indexes created
+2026-06-02 17:20:49 | INFO     | app.database:connect - ✅ MongoDB connected: data-scrapping
+2026-06-02 17:20:49 | WARNING  | app.utils.cache:connect - Redis connection failed: Error 111 connecting to localhost:6379. Connection refused.
+2026-06-02 17:23:15 | INFO     | app.main:lifespan - 🛑 Shutting down
+2026-06-02 17:23:15 | INFO     | app.database:disconnect - MongoDB connection closed
+2026-06-02 17:23:33 | INFO     | app.main:lifespan - 🚀 Starting Fast Lead Generation API
+2026-06-02 17:23:33 | INFO     | app.database:_create_indexes - ✅ Database indexes created
+2026-06-02 17:23:33 | INFO     | app.database:connect - ✅ MongoDB connected: data-scrapping
+2026-06-02 17:23:33 | WARNING  | app.utils.cache:connect - Redis connection failed: Error 111 connecting to localhost:6379. Connection refused.
+2026-06-02 17:28:52 | INFO     | app.main:lifespan - 🛑 Shutting down
+2026-06-02 17:28:52 | INFO     | app.database:disconnect - MongoDB connection closed
+2026-06-02 17:29:34 | INFO     | app.main:lifespan - 🚀 Starting Fast Lead Generation API
+2026-06-02 17:29:34 | INFO     | app.database:_create_indexes - ✅ Database indexes created
+2026-06-02 17:29:34 | INFO     | app.database:connect - ✅ MongoDB connected: data-scrapping
+2026-06-02 17:29:34 | WARNING  | app.utils.cache:connect - Redis connection failed: Error 111 connecting to localhost:6379. Connection refused.
+2026-06-02 17:31:44 | INFO     | app.main:lifespan - 🛑 Shutting down
+2026-06-02 17:31:44 | INFO     | app.database:disconnect - MongoDB connection closed
